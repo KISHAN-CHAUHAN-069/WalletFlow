@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-page: #0F1117;
+  --color-bg-card: #161B2E;
+  --color-bg-balance: #1E2235;
+  --color-bg-income: #0D2B20;
+  --color-bg-expense: #2B1620;
+
+  --color-accent-brand: #6C63FF;
+  --color-income-sem: #34D399;
+  --color-expense-sem: #F87171;
+
+  --color-chart-1: #6C63FF;
+  --color-chart-2: #F472B6;
+  --color-chart-3: #FBBF24;
+
+  --color-text-primary: #E2E8F0;
+  --color-text-muted: #64748B;
+  --color-border-custom: #1E2847;
+}
+
+body {
+  background-color: var(--color-bg-page);
+  color: var(--color-text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
