@@ -48,45 +48,41 @@ expense-tracker/
 ### Prerequisites
 
 - Node.js (v18 or higher recommended)
-- PostgreSQL database instance (or SQLite configuration)
 
-### Setup the Backend Server
+### Quick Start Instructions
 
+Run the backend and frontend in separate terminals:
+
+#### Terminal 1: Setup & Start Backend Server
 1. Navigate to the `server/` directory:
    ```bash
    cd server
    ```
-2. Setup your environment variables. Create a `.env` file in the `server/` root:
-   ```env
-   PORT=5000
-   DATABASE_URL="postgresql://username:password@localhost:5432/expense_tracker?schema=public"
-   JWT_SECRET="your_long_and_random_jwt_secret_key"
-   ```
-   *Note: If you wish to use SQLite instead of PostgreSQL, modify `server/prisma/schema.prisma` datasource provider to `"sqlite"` and set `DATABASE_URL="file:./dev.db"`.*
-
-3. Run database migrations:
+2. Initialize database & run migrations (creates the local `dev.db` SQLite database):
    ```bash
    npx prisma migrate dev --name init
    ```
-4. Start the development server:
+3. Start the Express development server:
    ```bash
    npm run dev
    ```
+   *The server runs on http://localhost:5000.*
 
-The server will run on `http://localhost:5000`.
-
-### Setup the Frontend Client
-
+#### Terminal 2: Start Frontend Client
 1. Navigate to the `client/` directory:
    ```bash
    cd client
    ```
-2. Start the Vite development server:
+2. Start the Vite React client:
    ```bash
    npm run dev
    ```
+   *The client runs on http://localhost:5173.*
+   
+Open **http://localhost:5173** in your web browser. You can login using the seeded test account:
+* **Email**: `test@example.com`
+* **Password**: `password123`
 
-The client will run on `http://localhost:5173`. Open this URL in your browser to view the application.
 
 ---
 
